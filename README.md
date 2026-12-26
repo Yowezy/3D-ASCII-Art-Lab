@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="3D ASCII Art Lab — a sphere rendered in ASCII characters" width="100%">
+  <img src="docs/banner.svg" alt="3D ASCII Art Lab — an ASCII black hole with a glowing orange accretion disk" width="100%">
 </p>
 
 # 3D ASCII Art Lab
@@ -12,15 +12,13 @@ camera, and export the result as PNG, true-vector SVG, or video.
 **Live demo:** https://3d-ascii-art-lab.vercel.app
 
 ```text
-        .:-=+*#%@
-     .-=+*#%@%#*+=-.
-   :=+*#%@%@@@@@%#*+=:
-  -+*#%@%@@@@@@@@@%#*+-
-  =*#%@%@@@@@@@@@@@%#*=
-  -+*#%@%@@@@@@@@@%#*+-
-   :=+*#%@%@@@@@%#*+=:
-     .-=+*#%@%#*+=-.
-        .:-=+*#%@
+              .:-=+*#%@%#*+=-:.
+           :=+*#%@%#*+=-.
+      .-=+*#%@%#*+=-.        .:-=+*#%@%#*+=-.
+  -=+*#%@%@@@@@@@@@@@%#*+=+*#%@%@@@@@@@@@@@%#*=-
+      .-=+*#%@%#*+=-.        .:-=+*#%@%#*+=-.
+           :=+*#%@%#*+=-.
+              .:-=+*#%@%#*+=-:.
 ```
 
 ## Quick start
