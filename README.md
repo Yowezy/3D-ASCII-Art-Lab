@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="3D ASCII Art Lab — pixel-art helmet exported from the lab, beside the project title" width="100%">
+  <img src="docs/banner-helmet.svg" alt="3D ASCII Art Lab — pixel-art helmet exported from the lab, beside the project title" width="100%">
 </p>
 
 # 3D ASCII Art Lab
@@ -13,22 +13,19 @@ camera, and export the result as PNG, true-vector SVG, or video.
 
 ## Quick start
 
-The app ships as **one self-contained HTML file**. There is nothing to
-install and no build step to run it:
+Built with **TypeScript, Vite, and WebGL** (Three.js). To run it locally:
 
 ```bash
-open index.html        # macOS — or just double-click the file
+npm install
+npm run dev
+# then open the local URL Vite prints
 ```
 
-Or serve the folder with any static file server:
+Production build:
 
 ```bash
-python3 -m http.server
-# then open http://localhost:8000
+npm run build   # type-checks, then builds into dist/
 ```
-
-> Three.js is loaded from a CDN (pinned to `0.160.0`), so the first load
-> needs an internet connection.
 
 ## What you can do
 
@@ -83,28 +80,16 @@ practically).
 ## Repository structure
 
 ```text
-index.html       the built, self-contained app — deploy or open this
-build.py         merges the readable sources in src/ into index.html
-docs/banner.svg  the ASCII banner at the top of this README
-```
-
-The readable source is organized the way the original React app was:
-
-```text
+index.html            page markup and control panel
 src/
-  app.js         state management + all UI wiring (ports App.tsx / ControlPanel.tsx)
-  renderer.js    the Three.js scene/engine (ports ThreeJSRenderer.tsx)
-  shaders.js     the GLSL effects: levels, ASCII, dither (ports utils/shaders.ts)
-  presets.js     the 20 built-in presets (ports utils/presets.ts)
-  three.js       Three.js + addons re-export (ports utils/three.ts)
-  styles.css     all styling
-  body.html      the page body markup
-```
-
-After editing anything in `src/`, regenerate the single-file build:
-
-```bash
-python3 build.py
+  main.ts             control panel, export modal, custom cursor
+  renderer.ts         Three.js WebGL engine, loaders, export capture
+  shaders.ts          GLSL levels / ASCII / dither passes
+  presets.ts          the 20 built-in presets
+  types.ts            shared effect and preset types
+  style.css           all styling
+docs/banner-helmet.svg  the banner at the top of this README
+REWRITE.md            rewrite checklist and verification notes
 ```
 
 ## Notes on fidelity
