@@ -11,16 +11,6 @@ camera, and export the result as PNG, true-vector SVG, or video.
 
 **Live demo:** https://3d-ascii-art-lab.vercel.app
 
-```text
-              .:-=+*#%@%#*+=-:.
-           :=+*#%@%#*+=-.
-      .-=+*#%@%#*+=-.        .:-=+*#%@%#*+=-.
-  -=+*#%@%@@@@@@@@@@@%#*+=+*#%@%@@@@@@@@@@@%#*=-
-      .-=+*#%@%#*+=-.        .:-=+*#%@%#*+=-.
-           :=+*#%@%#*+=-.
-              .:-=+*#%@%#*+=-:.
-```
-
 ## Quick start
 
 The app ships as **one self-contained HTML file**. There is nothing to
