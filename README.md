@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="3D ASCII Art Lab — an ASCII black hole with a glowing orange accretion disk" width="100%">
+  <img src="docs/banner.svg" alt="3D ASCII Art Lab — pixel-art helmet exported from the lab, beside the project title" width="100%">
 </p>
 
 # 3D ASCII Art Lab
